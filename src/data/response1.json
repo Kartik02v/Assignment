@@ -1,0 +1,73 @@
+{
+  "categories": {
+    "Agriculture": {
+      "Acreage": {},
+      "Inputs": {},
+      "Livestock": {},
+      "Production": {},
+      "Stocks": {},
+      "Value of Output": {},
+      "Yield": {}
+    },
+    "Banking": {
+      "Advances": {},
+      "Bank Accounts": {},
+      "Bank Assets": {},
+      "Bank Deposits": {},
+      "Bank Performance": {},
+      "Borrower Accounts": {},
+      "Cooperative Banks": {},
+      "Deposits": {},
+      "Liabilities": {},
+      "Network": {}
+    },
+    "Capital Markets": {
+      "Bond Markets": {},
+      "Capital Raising": {},
+      "DII": {},
+      "Equity Markets": {},
+      "FPI": {},
+      "Money Markets": {}
+    },
+    "Climate": {
+      "Rainfall": {},
+      "Reservoir Level": {}
+    },
+    "Commodity Prices": {
+      "Domestic Prices": {},
+      "International Prices": {},
+      "MSP": {},
+      "Mandi Transactions": {}
+    },
+    "Energy": {
+      "Coal": {},
+      "Electricity": {},
+      "Petroleum": {},
+      "Power": {}
+    },
+    "External Sector": {
+      "Balance of Payments": {},
+      "External Debt": {},
+      "FDI": {},
+      "FX Reserves": {},
+      "Invisibles": {},
+      "Remittances": {}
+    },
+    "FX Market": {
+      "Effective FX Rates": {},
+      "FX Intervention": {},
+      "FX Rates": {},
+      "Forward Premia": {}
+    },
+    "Foreign Trade": {
+      "Merchandise Trade": {},
+      "Services Trade": {}
+    },
+    "Government Finances": {
+      "Central Finances": {},
+      "Direct Taxes": {},
+      "GST": {},
+      "Small Savings": {}
+    }
+  }
+}

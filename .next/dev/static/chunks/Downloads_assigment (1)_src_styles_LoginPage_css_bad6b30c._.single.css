@@ -1,0 +1,158 @@
+/* [project]/Downloads/assigment (1)/src/styles/LoginPage.css [app-client] (css) */
+.login-container {
+  background: #f5f5f5;
+  flex-direction: column;
+  min-height: 100vh;
+  display: flex;
+}
+
+.login-header {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  display: flex;
+  box-shadow: 0 2px 8px #0000001a;
+}
+
+.header-left {
+  flex: 1;
+  align-items: center;
+  gap: 20px;
+  display: flex;
+}
+
+.logo {
+  color: #fff;
+  white-space: nowrap;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.header-search {
+  background: #ffffffe6;
+  border: none;
+  border-radius: 4px;
+  flex: 1;
+  max-width: 300px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+.header-nav {
+  align-items: center;
+  gap: 20px;
+  display: flex;
+}
+
+.header-nav a {
+  color: #fff;
+  font-size: 13px;
+  text-decoration: none;
+  transition: opacity .2s;
+}
+
+.header-nav a:hover {
+  opacity: .8;
+}
+
+.login-form-container {
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  display: flex;
+}
+
+.login-form {
+  background: #fff;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 400px;
+  padding: 40px;
+  box-shadow: 0 2px 12px #00000014;
+}
+
+.login-icon {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 40px;
+}
+
+.login-form h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 24px;
+}
+
+.error-message {
+  color: #c33;
+  background: #fee;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  padding: 10px;
+  font-size: 13px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  color: #666;
+  margin-bottom: 6px;
+  font-size: 13px;
+  display: block;
+}
+
+.form-group input {
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.form-group input:focus {
+  border-color: #2a5298;
+  outline: none;
+  box-shadow: 0 0 0 3px #2a52981a;
+}
+
+.login-button {
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  border: none;
+  border-radius: 4px;
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: transform .2s;
+}
+
+.login-button:hover {
+  transform: translateY(-1px);
+}
+
+.login-links {
+  justify-content: space-between;
+  margin-top: 20px;
+  font-size: 13px;
+  display: flex;
+}
+
+.login-links a {
+  color: #2a5298;
+  text-decoration: none;
+}
+
+.login-links a:hover {
+  text-decoration: underline;
+}
+
+/*# sourceMappingURL=Downloads_assigment%20%281%29_src_styles_LoginPage_css_bad6b30c._.single.css.map*/

@@ -1,0 +1,293 @@
+/* [project]/Downloads/assigment (1)/src/styles/CataloguePage.css [app-client] (css) */
+.catalogue-container {
+  background: #f5f5f5;
+  flex-direction: column;
+  min-height: 100vh;
+  display: flex;
+}
+
+.catalogue-header {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  display: flex;
+  box-shadow: 0 2px 8px #0000001a;
+}
+
+.header-left {
+  flex: 1;
+  align-items: center;
+  gap: 20px;
+  display: flex;
+}
+
+.header-search {
+  background: #ffffffe6;
+  border: none;
+  border-radius: 4px;
+  flex: 1;
+  max-width: 400px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+.header-nav {
+  align-items: center;
+  gap: 15px;
+  display: flex;
+}
+
+.header-nav a, .logout-button {
+  color: #fff;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 13px;
+  text-decoration: none;
+  transition: opacity .2s;
+}
+
+.logout-button {
+  background: #fff3;
+  border-radius: 4px;
+  padding: 6px 12px;
+}
+
+.header-nav a:hover, .logout-button:hover {
+  opacity: .8;
+}
+
+.catalogue-content {
+  flex: 1;
+  display: flex;
+}
+
+.sidebar {
+  background: #fff;
+  border-right: 1px solid #e0e0e0;
+  width: 240px;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.dataset-selector {
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 30px;
+  display: flex;
+}
+
+.dataset-btn {
+  cursor: pointer;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px 12px;
+  font-size: 13px;
+  transition: all .2s;
+}
+
+.dataset-btn.active {
+  color: #fff;
+  background: #1e3c72;
+  border-color: #1e3c72;
+}
+
+.dataset-btn:hover {
+  border-color: #1e3c72;
+}
+
+.categories-section h3 {
+  color: #333;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.categories-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.categories-list li {
+  margin-bottom: 6px;
+}
+
+.category-btn {
+  text-align: left;
+  color: #666;
+  cursor: pointer;
+  background: none;
+  border: none;
+  border-left: 3px solid #0000;
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 13px;
+  transition: all .2s;
+}
+
+.category-btn:hover {
+  color: #1e3c72;
+  background: #f5f5f5;
+}
+
+.category-btn.active {
+  color: #1e3c72;
+  background: #f0f4f8;
+  border-left-color: #1e3c72;
+  font-weight: 600;
+}
+
+.main-content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.no-selection {
+  text-align: center;
+  color: #999;
+  padding: 60px 20px;
+  font-size: 16px;
+}
+
+.content-header {
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  display: flex;
+}
+
+.content-header h2 {
+  color: #333;
+  margin: 0;
+  font-size: 24px;
+}
+
+.filter-controls {
+  gap: 10px;
+  display: flex;
+}
+
+.filter-btn {
+  cursor: pointer;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 8px 14px;
+  font-size: 13px;
+  transition: all .2s;
+}
+
+.filter-btn:hover {
+  background: #f5f5f5;
+  border-color: #1e3c72;
+}
+
+.table-wrapper {
+  background: #fff;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px #0000000d;
+}
+
+.data-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+
+.data-table thead {
+  background: #f8f9fa;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.data-table th {
+  text-align: left;
+  color: #333;
+  padding: 14px;
+  font-weight: 600;
+}
+
+.data-table td {
+  color: #666;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 12px 14px;
+}
+
+.data-table tbody tr:hover {
+  background: #f9f9f9;
+}
+
+.action-buttons {
+  gap: 8px;
+  display: flex;
+}
+
+.action-btn {
+  cursor: pointer;
+  background: none;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  padding: 4px 8px;
+  font-size: 12px;
+  transition: all .2s;
+}
+
+.action-btn:hover {
+  background: #f0f4f8;
+  border-color: #1e3c72;
+}
+
+.no-data {
+  text-align: center;
+  color: #999;
+  padding: 40px 14px;
+}
+
+.pagination {
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  display: flex;
+}
+
+.pagination button {
+  cursor: pointer;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 8px 14px;
+  font-size: 13px;
+  transition: all .2s;
+}
+
+.pagination button:hover:not(:disabled) {
+  color: #fff;
+  background: #1e3c72;
+  border-color: #1e3c72;
+}
+
+.pagination button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.page-info {
+  color: #666;
+  text-align: center;
+  min-width: 120px;
+  font-size: 13px;
+}
+
+.results-info {
+  text-align: right;
+  color: #999;
+  font-size: 12px;
+}
+
+/*# sourceMappingURL=Downloads_assigment%20%281%29_src_styles_CataloguePage_css_bad6b30c._.single.css.map*/

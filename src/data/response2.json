@@ -1,0 +1,81 @@
+{
+  "categories": {
+    "Africa": {
+      "Egypt": {},
+      "Ethiopia": {},
+      "Ghana": {},
+      "Kenya": {},
+      "Libya": {},
+      "Mauritius": {},
+      "Morocco": {},
+      "Nigeria": {},
+      "Somalia": {},
+      "South Africa": {},
+      "Sudan": {},
+      "Tanzania": {},
+      "Uganda": {},
+      "Zimbabwe": {}
+    },
+    "Americas": {
+      "Argentina": {},
+      "Brazil": {},
+      "Canada": {},
+      "Chile": {},
+      "Colombia": {},
+      "Mexico": {},
+      "Peru": {},
+      "United States": {}
+    },
+    "Asia": {
+      "Bangladesh": {},
+      "China": {},
+      "Hong Kong": {},
+      "India": {},
+      "Indonesia": {},
+      "Japan": {},
+      "Malaysia": {},
+      "Pakistan": {},
+      "Philippines": {},
+      "Singapore": {},
+      "South Korea": {},
+      "Thailand": {},
+      "Vietnam": {}
+    },
+    "Europe": {
+      "Austria": {},
+      "Belgium": {},
+      "Bulgaria": {},
+      "Croatia": {},
+      "Czech Republic": {},
+      "Denmark": {},
+      "Finland": {},
+      "France": {},
+      "Germany": {},
+      "Greece": {},
+      "Hungary": {},
+      "Ireland": {},
+      "Italy": {},
+      "Netherlands": {},
+      "Poland": {},
+      "Portugal": {},
+      "Romania": {},
+      "Russia": {},
+      "Spain": {},
+      "Sweden": {},
+      "Switzerland": {},
+      "Turkey": {},
+      "United Kingdom": {}
+    },
+    "Middle East": {
+      "Iran": {},
+      "Iraq": {},
+      "Israel": {},
+      "Saudi Arabia": {},
+      "UAE": {}
+    },
+    "Oceania": {
+      "Australia": {},
+      "New Zealand": {}
+    }
+  }
+}
